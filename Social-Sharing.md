@@ -11,21 +11,48 @@ GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
 
 ### LinkedIn Post Template
 ```
-🚀 Excited to share Task Tracker CLI - a Python-based command-line task management tool!
+🚀 Excited to share my latest open-source project: Task Tracker CLI!
+
+As part of my Python development journey with @Roadmap.sh, I've created a command-line task management tool that helps developers organize their work efficiently.
 
 ✨ Key Features:
-• Create and manage tasks efficiently
-• Filter tasks by status and priority
-• Automatic data persistence
-• Modern Python implementation
+• Intuitive command-line interface
+• Task creation and management
+• Status tracking (todo/in-progress/done)
+• Automatic data persistence with JSON
+• Built with modern Python practices
 
-🔧 Built with Python 3.10+
-📦 Easy installation via pip
-🤝 Open source and welcoming contributions
+🛠 Technical Stack:
+• Python 3.10+
+• JSON for data storage
+• Type hints for better code quality
+• Comprehensive test coverage
+• Well-documented codebase
 
-Try it out: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+🔍 Perfect for:
+• Developers who live in the terminal
+• Teams looking for a lightweight task tracker
+• Python enthusiasts interested in CLI tools
+• Anyone learning Python project structure
 
-#Python #OpenSource #Programming #DeveloperTools #Productivity
+🤝 Open Source & Ready for Contributors:
+• Clean, documented code
+• Detailed contribution guidelines
+• Active project maintenance
+• Welcoming community
+
+Try it out:
+```bash
+git clone https://github.com/quantuumhedgehog/roadmaps-python-task-tracker.git
+cd roadmaps-python-task-tracker
+pip install .
+```
+
+GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+
+#Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
+
+P.S. Stars and feedback are greatly appreciated! 🌟
 ```
 
 ### Twitter/X Template
@@ -208,10 +235,19 @@ def get_tasks(status: Optional[str] = None) -> List[Task]:
 
 ## Try It Out! 🎯
 
-You can install the package using pip:
+You can install the package directly from GitHub:
 
 ```bash
-pip install task-tracker-cli
+# Clone the repository
+git clone https://github.com/quantuumhedgehog/roadmaps-python-task-tracker.git
+cd roadmaps-python-task-tracker
+
+# Create and activate virtual environment (recommended)
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install the package
+pip install .
 ```
 
 Basic usage:
@@ -379,7 +415,14 @@ As part of my Python development journey with @Roadmap.sh, I've created a comman
 • Active project maintenance
 • Welcoming community
 
-Try it out: [Your GitHub Repository URL]
+Try it out:
+```bash
+git clone https://github.com/quantuumhedgehog/roadmaps-python-task-tracker.git
+cd roadmaps-python-task-tracker
+pip install .
+```
+
+GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
 
 #Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
 

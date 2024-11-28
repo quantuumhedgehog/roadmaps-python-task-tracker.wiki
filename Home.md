@@ -1,23 +1,23 @@
-# Welcome to Task Tracker CLI Wiki! 
+# Welcome to Task Tracker CLI Wiki! 📍
 
 A robust command-line task management application built in Python that helps you organize and track your tasks efficiently.
 
 > This is an implementation of the [Task Tracker Project](https://roadmap.sh/projects/task-tracker) from roadmap.sh.
 
-## Quick Navigation 
+## Quick Navigation 📍
 
-- [Features](#-features) - Discover what Task Tracker CLI can do
-- [Getting Started](#-installation) - Installation and basic setup
-- [User Guide](#-usage) - Learn how to use Task Tracker CLI
-- [Development Guide](#-development) - Information for developers
-- [Data Storage](#-data-storage) - How your data is stored
-- [Contributing](#-acknowledgments) - How to contribute to the project
+- [[Features]] - Discover what Task Tracker CLI can do
+- [[Getting Started]] - Installation and basic setup
+- [[User Guide]] - Learn how to use Task Tracker CLI
+- [[Development Guide]] - Information for developers
+- [[Data Storage]] - How your data is stored
+- [[Contributing]] - How to contribute to the project
 
-## Overview 
+## Overview 📚
 
 Task Tracker CLI is a powerful yet simple command-line application that helps you manage your tasks effectively. Whether you're a developer managing project tasks or someone looking to organize personal todos, Task Tracker CLI provides an efficient way to track your work.
 
-## Quick Start 
+## Quick Start 🚀
 
 ```shell
 # Install the application
@@ -30,23 +30,23 @@ task-cli add "Complete the project documentation"
 task-cli list
 ```
 
-## Need Help? 
+## Need Help? 🤔
 
-- Check out our [User Guide](#-usage) for detailed instructions
-- Visit our [Troubleshooting](#-development) page for common issues
-- Review our [FAQ](#-license) for quick answers
+- Check out our [[User Guide]] for detailed instructions
+- Visit our [[Troubleshooting]] page for common issues
+- Review our [[FAQ]] for quick answers
 
-## Contributing 
+## Contributing 🤝
 
-We welcome contributions! See our [Contributing](#-acknowledgments) guide to get started.
+We welcome contributions! See our [[Contributing]] guide to get started.
 
-## License and Credits 
+## License and Credits 📜
 
-This project is licensed under the MIT License. See the [License](#-license) page for details.
+This project is licensed under the MIT License. See the [[License]] page for details.
 
 Special thanks to [Roadmap.sh](https://roadmap.sh/) and [Codeium AI](https://codeium.com/) for their support in this project.
 
-## Features
+## Features 🎉
 
 - **Task Management**
   - Create tasks with descriptions
@@ -59,12 +59,12 @@ Special thanks to [Roadmap.sh](https://roadmap.sh/) and [Codeium AI](https://cod
   - Timestamps for creation and updates
   - Data integrity checks
 
-## Prerequisites
+## Prerequisites 📝
 
 - Python 3.10 or higher
 - pip (Python package installer)
 
-## Installation
+## Installation 📦
 
 ### From Source
 
@@ -102,7 +102,7 @@ python -m build
 pip install dist/task_cli-0.1.0-py3-none-any.whl
 ```
 
-## Usage
+## Usage 📚
 
 The `task-cli` command provides several subcommands for task management:
 
@@ -134,7 +134,7 @@ task-cli mark-progress <task-id>
 task-cli mark-done <task-id>
 ```
 
-## Development
+## Development 📈
 
 ### Testing
 
@@ -190,7 +190,7 @@ task-tracker-cli/           # Root project directory
 └── pyproject.toml         # Project metadata and dependencies
 ```
 
-## Data Storage
+## Data Storage 📁
 
 Tasks are stored in a JSON file (`tasks.json` by default) with the following schema:
 
@@ -206,11 +206,11 @@ Tasks are stored in a JSON file (`tasks.json` by default) with the following sch
 ]
 ```
 
-## License
+## License 📜
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [[License]] file for details.
 
-## Acknowledgments
+## Acknowledgments 🙏
 
 This project is prepared within the [Python Developer](https://roadmap.sh/python) path on [Roadmap.sh](https://roadmap.sh/).
 

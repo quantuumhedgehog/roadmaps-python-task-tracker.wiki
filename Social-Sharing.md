@@ -116,13 +116,53 @@ tags: python, cli, productivity, opensource
 
 ## Dev.to Article 📝
 
+### Cover Image Guidelines
+
+Create an eye-catching cover image (1280x669px recommended) that includes:
+- Project name "Task Tracker CLI"
+- Python logo
+- Terminal/CLI visual element
+- Clean, minimal design
+- Dark theme colors (developer-friendly)
+
+Suggested tools:
+- Canva.com (free, easy to use)
+- Figma (more professional)
+- Adobe Express (good templates)
+
+Example design layout:
+```
++------------------------------------------+
+|                                          |
+|    🐍 Task Tracker CLI                   |
+|    Command-line task management in Python |
+|                                          |
+|    [Terminal-style illustration]         |
+|    $ task-cli add "New feature"          |
+|    $ task-cli list                       |
+|                                          |
+|    Part of Python Developer Journey      |
+|    roadmap.sh/python                     |
+|                                          |
++------------------------------------------+
+```
+
+Colors suggestion:
+- Background: #1E1E1E (dark gray)
+- Text: #FFFFFF (white)
+- Accents: #3776AB (Python blue)
+- Terminal: #282C34 (darker gray)
+- Highlights: #98C379 (terminal green)
+
+---
+
 ```markdown
 ---
 title: My First Open Source Project: Building a Task Tracker CLI with Python
 description: A journey into open source development following the Python Developer roadmap on Roadmap.sh
 tags: python, beginners, opensource, cli
 series: Python Developer Journey
-cover_image: https://your-cover-image-url.jpg # You can add a custom cover image
+cover_image: https://dev-to-uploads.s3.amazonaws.com/uploads/articles/your-image-path.jpg  # Replace with your uploaded image URL
 ---
 
 # Building My First Open Source Project: Task Tracker CLI

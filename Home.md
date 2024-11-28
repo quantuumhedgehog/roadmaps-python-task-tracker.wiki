@@ -12,6 +12,7 @@ A robust command-line task management application built in Python that helps you
 - [[Development Guide]] - Information for developers
 - [[Data Storage]] - How your data is stored
 - [[Contributing]] - How to contribute to the project
+- [[Social Sharing]] - Share and promote the project
 
 ## Overview 📚
 

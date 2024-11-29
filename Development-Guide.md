@@ -143,6 +143,31 @@ mkdocs build
 - Development Guide
 - Contributing Guide
 
+## Documentation Development
+
+### Documentation Tools
+The project uses several tools for documentation:
+- **Sphinx** - For generating comprehensive API documentation
+- **sphinx-autoapi** - For automatic API documentation generation
+- **twine** and **build** - For package building and publishing
+
+### Building Documentation
+1. Install documentation dependencies:
+```shell
+pip install -e ".[docs]"
+```
+
+2. Build the documentation:
+```shell
+cd docs
+make html
+```
+
+The documentation will be available in `docs/_build/html`.
+
+### Commit Messages
+The project follows the Conventional Commits specification. Please refer to the README for detailed commit message guidelines.
+
 ## Debugging
 
 ### Using debugger

@@ -17,6 +17,17 @@ A robust command-line task management application built in Python that helps you
 
 Task Tracker CLI is a powerful yet simple command-line application that helps you manage your tasks effectively. Whether you're a developer managing project tasks or someone looking to organize personal todos, Task Tracker CLI provides an efficient way to track your work.
 
+## Documentation Structure 📑
+
+The project documentation is organized into several key files:
+
+- **README.md** - Main project documentation and quick start guide
+- **CHANGELOG.md** - Tracks all project changes and version history
+- **FUTURELOG.md** - Outlines planned features and improvements
+- **Sphinx Documentation** - Comprehensive API documentation and guides
+
+For detailed information about specific aspects of the project, please refer to the wiki sections listed in Quick Navigation above.
+
 ## Quick Start 🚀
 
 ```shell

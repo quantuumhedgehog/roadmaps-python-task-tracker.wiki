@@ -1,4 +1,4 @@
-# Features ✨
+# Features 
 
 ## Task Management
 
@@ -60,3 +60,23 @@
   - unittest implementation
   - pytest implementation
 - Code coverage reporting
+
+## Upcoming Features 
+### Version 0.2.0 - Command Enhancements
+- Extended help command with detailed examples
+- Detailed task information viewing by ID
+- Multiple task ID processing
+- Text search within tasks
+- Data management features:
+  - Database backup
+  - Task export/import
+  - Database integrity tools
+  - Task archiving
+- Multiple output formats (JSON, Table, Ticket, Markdown)
+
+### Version 0.3.0 - Task Organization
+- Priority levels
+- Category and tags support
+- Enhanced task properties
+
+For a complete roadmap of planned features, please refer to FUTURELOG.md in the main repository.

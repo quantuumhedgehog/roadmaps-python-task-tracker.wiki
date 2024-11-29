@@ -11,7 +11,6 @@ A robust command-line task management application built in Python that helps you
 - [[User Guide]] - Learn how to use Task Tracker CLI
 - [[Development Guide]] - Information for developers
 - [[Data Storage]] - How your data is stored
-- [[Contributing]] - How to contribute to the project
 - [[Social Sharing]] - Share and promote the project
 
 ## Overview 📚
@@ -37,15 +36,11 @@ task-cli list
 - Visit our [[Troubleshooting]] page for common issues
 - Review our [[FAQ]] for quick answers
 
-## Contributing 🤝
-
-We welcome contributions! See our [[Contributing]] guide to get started.
-
 ## License and Credits 📜
 
 This project is licensed under the MIT License. See the [[License]] page for details.
 
-Special thanks to [Roadmap.sh](https://roadmap.sh/) and [Codeium AI](https://codeium.com/) for their support in this project.
+Special thanks to [Roadmap.sh](https://roadmap.sh/) for this learning project.
 
 ## Features 🎉
 
@@ -214,5 +209,3 @@ This project is licensed under the MIT License - see the [[License]] file for de
 ## Acknowledgments 🙏
 
 This project is prepared within the [Python Developer](https://roadmap.sh/python) path on [Roadmap.sh](https://roadmap.sh/).
-
-Documentation and unit tests improvements were generated with assistance from [Codeium AI](https://codeium.com/).

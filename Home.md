@@ -13,6 +13,11 @@ A robust command-line task management application built in Python that helps you
 - [[Data Storage]] - How your data is stored
 - [[Social Sharing]] - Share and promote the project
 
+📚 **Additional Resources**:
+- [Read the Docs](https://roadmaps-python-task-tracker.readthedocs.io/) - Comprehensive API documentation
+- [GitHub Repository](https://github.com/quantuumhedgehog/roadmaps-python-task-tracker) - Source code
+- [TestPyPI Package](https://test.pypi.org/project/quantuumhedgehog-task-cli/) - Package distribution
+
 ## Overview 📚
 
 Task Tracker CLI is a powerful yet simple command-line application that helps you manage your tasks effectively. Whether you're a developer managing project tasks or someone looking to organize personal todos, Task Tracker CLI provides an efficient way to track your work.

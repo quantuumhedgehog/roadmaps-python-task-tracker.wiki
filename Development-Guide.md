@@ -128,7 +128,13 @@ python -m build
 
 ## Documentation
 
-### Building Documentation
+The project's documentation is available in multiple formats:
+
+- **API Documentation**: Available on [Read the Docs](https://roadmaps-python-task-tracker.readthedocs.io/)
+- **User Guide**: Available in this wiki
+- **Source Code Documentation**: Available in docstrings and through Sphinx
+
+### Building Documentation Locally
 ```shell
 # Generate API documentation
 pdoc --html src/task_cli

@@ -126,7 +126,7 @@ If the data file becomes corrupted:
 
 ## Getting Help
 
-- Use `task-cli` for command overview
-- Use `task-cli <command>` for specific command help
+- Use `task-cli` for command overview #TODO: Feature is not yet implemented
+- Use `task-cli <command>` for specific command help #TODO: Feature is not yet implemented
 - Visit our [Troubleshooting](Troubleshooting) page
 - Check our [FAQ](FAQ) for common questions

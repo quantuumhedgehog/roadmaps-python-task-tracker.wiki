@@ -62,12 +62,12 @@ task-cli mark-progress 1
 
 To verify that Task Tracker CLI is installed correctly:
 
-1. Check the version:
+1. Check the version (Not implemented yet):
 ```shell
 task-cli --version
 ```
 
-2. View help information:
+2. View help information (Not implemented yet):
 ```shell
 task-cli --help
 ```

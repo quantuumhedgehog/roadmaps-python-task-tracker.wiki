@@ -67,9 +67,10 @@ To verify that Task Tracker CLI is installed correctly:
 task-cli --version
 ```
 
-2. View help information (Not implemented yet):
+2. View help information:
 ```shell
-task-cli --help
+# Run task-cli without parameters to display help
+task-cli
 ```
 
 ## Configuration

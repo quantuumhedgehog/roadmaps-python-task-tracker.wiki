@@ -3,6 +3,7 @@
 ## Quick Share Links
 
 ### GitHub
+
 ```
 Check out Task Tracker CLI - a robust Python command-line task management tool! 🚀
 GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
@@ -10,6 +11,7 @@ GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
 ```
 
 ### LinkedIn Post Template
+
 ```
 🚀 Excited to share my latest open-source project: Task Tracker CLI!
 
@@ -48,15 +50,17 @@ cd roadmaps-python-task-tracker
 pip install .
 ```
 
-GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+GitHub: <https://github.com/quantuumhedgehog/roadmaps-python-task-tracker>
 
-#Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
+# Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
 
 P.S. Stars and feedback are greatly appreciated! 🌟
+
 ```
 
 ### Twitter/X Template
 ```
+
 📢 Introducing Task Tracker CLI: A powerful Python task management tool!
 
 ✨ Features:
@@ -65,18 +69,21 @@ P.S. Stars and feedback are greatly appreciated! 🌟
 • JSON storage
 • CLI interface
 
-🔗 https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+🔗 <https://github.com/quantuumhedgehog/roadmaps-python-task-tracker>
 
-#Python #OpenSource #DevTools
+# Python #OpenSource #DevTools
+
 ```
 
 ### Reddit Post Template (r/Python, r/programming)
 ```
+
 Task Tracker CLI - A Python Command-Line Task Management Tool
 
 Hi everyone! I'd like to share a task management CLI tool I built using Python. It's designed to help developers track their tasks efficiently right from the command line.
 
 Key Features:
+
 - Create and manage tasks with descriptions
 - Filter tasks by status (todo/in-progress/done)
 - Automatic JSON storage with backup system
@@ -84,7 +91,8 @@ Key Features:
 
 The project is open source and welcomes contributions. I'd love to hear your feedback and suggestions!
 
-GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+GitHub: <https://github.com/quantuumhedgehog/roadmaps-python-task-tracker>
+
 ```
 
 ### Dev.to Article Structure
@@ -114,92 +122,8 @@ tags: python, cli, productivity, opensource
 [Call to action for contributions]
 ```
 
-## Dev.to Article 📝
-
-### Cover Image Guidelines
-
-Create an eye-catching cover image (1280x669px recommended) that includes:
-- Project name "Task Tracker CLI"
-- Python logo
-- Terminal/CLI visual element
-- Clean, minimal design
-- Dark theme colors (developer-friendly)
-
-Suggested tools:
-- Canva.com (free, easy to use)
-- Figma (more professional)
-- Adobe Express (good templates)
-
-Example design layout:
-```
-+------------------------------------------+
-|                                          |
-|    🐍 Task Tracker CLI                   |
-|    Command-line task management in Python |
-|                                          |
-|    [Terminal-style illustration]         |
-|    $ task-cli add "New feature"          |
-|    $ task-cli list                       |
-|                                          |
-|    Part of Python Developer Journey      |
-|    roadmap.sh/python                     |
-|                                          |
-+------------------------------------------+
-```
-
-Colors suggestion:
-- Background: #1E1E1E (dark gray)
-- Text: #FFFFFF (white)
-- Accents: #3776AB (Python blue)
-- Terminal: #282C34 (darker gray)
-- Highlights: #98C379 (terminal green)
-
----
-
-```markdown
----
-title: My First Open Source Project: Building a Task Tracker CLI with Python
-description: A journey into open source development following the Python Developer roadmap on Roadmap.sh
-tags: python, beginners, opensource, cli
-series: Python Developer Journey
-cover_image: https://dev-to-uploads.s3.amazonaws.com/uploads/articles/your-image-path.jpg  # Replace with your uploaded image URL
----
-
-# Building My First Open Source Project: Task Tracker CLI
-
-Hello Dev.to community! 👋 I'm excited to share my first open-source project, which marks an important milestone in my Python development journey. This project is part of my learning path following the [Python Developer roadmap](https://roadmap.sh/python) on Roadmap.sh.
-
-## The Journey Begins 🚀
-
-As a developer following the Python Developer roadmap, I wanted to create something practical that would help me understand both Python best practices and project organization. The Task Tracker CLI project emerged as a perfect starting point – it's focused enough to be manageable yet complex enough to learn from.
-
-## Why a CLI Task Tracker? 🤔
-
-While there are many task management tools available, I chose to build a CLI tool because:
-1. It focuses on core Python concepts
-2. It's useful for developers who live in the terminal
-3. It provides hands-on experience with:
-   - Command-line interfaces
-   - Data persistence
-   - Project structure
-   - Testing practices
-
-## Technical Implementation ⚙️
-
-### Core Features
-
-```python
-# Example of task creation
-@click.command()
-@click.argument('description')
-def add_task(description: str) -> None:
-    """Add a new task with the given description."""
-    task = Task(description=description)
-    storage.save_task(task)
-    click.echo(f"Created task {task.id}: {task.description}")
-```
-
 The project implements:
+
 - Task management (create, update, delete)
 - Status tracking (todo/in-progress/done)
 - Data persistence using JSON
@@ -208,7 +132,7 @@ The project implements:
 
 ### Project Structure
 
-```
+```yaml
 task-tracker-cli/
 ├── src/
 │   └── task_cli/
@@ -249,9 +173,11 @@ This project taught me several important aspects of Python development:
 ## Challenges and Solutions 💪
 
 ### Challenge 1: Project Structure
+
 Initially, I struggled with organizing the project structure. The Python Developer roadmap helped by providing clear guidelines on modern Python project organization.
 
 ### Challenge 2: Testing Strategy
+
 I implemented two testing approaches (unittest and pytest) to understand different testing philosophies in Python.
 
 ```python
@@ -263,6 +189,7 @@ def test_add_task():
 ```
 
 ### Challenge 3: Type Hints
+
 Learning to use type hints effectively improved code quality and IDE support:
 
 ```python
@@ -291,6 +218,7 @@ pip install .
 ```
 
 Basic usage:
+
 ```bash
 # Add a new task
 task-cli add "Complete the project documentation"
@@ -305,6 +233,7 @@ task-cli mark-progress 1
 ## What's Next? 🛣️
 
 This is just the first step in my Python development journey. Following the roadmap, I plan to:
+
 1. Add more advanced features
 2. Implement database storage
 3. Create a web interface
@@ -320,6 +249,7 @@ The project is open source and welcomes contributions! Whether you're also learn
 ## Acknowledgments 🙏
 
 Special thanks to:
+
 - [Roadmap.sh](https://roadmap.sh/) for providing an excellent learning path
 - The Python community for their amazing resources
 - [Codeium AI](https://codeium.com/) for assistance in documentation
@@ -352,6 +282,7 @@ Let me know what you think! Have you built similar projects while learning Pytho
 ## Promotion Strategy
 
 ### 1. GitHub
+
 - Star your own repository
 - Add topics to your repository
 - Create a release with changelog
@@ -359,22 +290,26 @@ Let me know what you think! Have you built similar projects while learning Pytho
 - Add project to your GitHub profile
 
 ### 2. Package Repositories
+
 - Publish to PyPI
 - Add project to Python Package Index
 - Create conda package
 
 ### 3. Documentation
+
 - Host documentation on ReadTheDocs
 - Create tutorial videos
 - Write blog posts about implementation details
 
 ### 4. Community Engagement
+
 - Share on Python Discord servers
 - Present at local Python meetups
 - Contribute to Python newsletters
 - Engage with similar projects
 
 ### 5. Content Creation
+
 - Write technical articles
 - Create usage tutorials
 - Share development insights
@@ -424,6 +359,7 @@ Let me know what you think! Have you built similar projects while learning Pytho
 ## LinkedIn Strategy 🎯
 
 ### Initial Project Launch Post
+
 ```
 🚀 Excited to share my latest open-source project: Task Tracker CLI!
 
@@ -462,15 +398,17 @@ cd roadmaps-python-task-tracker
 pip install .
 ```
 
-GitHub: https://github.com/quantuumhedgehog/roadmaps-python-task-tracker
+GitHub: <https://github.com/quantuumhedgehog/roadmaps-python-task-tracker>
 
-#Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
+# Python #OpenSource #Programming #DeveloperTools #Productivity #CLI #TaskManagement #CodingCommunity
 
 P.S. Stars and feedback are greatly appreciated! 🌟
+
 ```
 
 ### Weekly Update Post Template
 ```
+
 📊 Weekly Update: Task Tracker CLI
 
 This week's highlights:
@@ -482,11 +420,13 @@ This week's highlights:
 Special thanks to [contributors] for their valuable input!
 
 [GitHub Repository URL]
-#Python #OpenSource #WeeklyUpdate
+# Python #OpenSource #WeeklyUpdate
+
 ```
 
 ### Feature Spotlight Post
 ```
+
 🔍 Feature Spotlight: [Feature Name] in Task Tracker CLI
 
 Deep dive into our [feature name]:
@@ -502,7 +442,8 @@ Try it yourself:
 [Command example]
 
 Full documentation: [Wiki URL]
-#Python #Programming #OpenSource
+# Python #Programming #OpenSource
+
 ```
 
 ### Tips for LinkedIn Engagement
@@ -541,37 +482,43 @@ Full documentation: [Wiki URL]
 
 1. **Tutorial Series**
    ```
+
    🎓 Task Tracker CLI Tutorial Series: Part 1
-   
+
    Today we'll explore how to [specific topic]:
    • Basic concept
    • Implementation details
    • Best practices
    • Common pitfalls
-   
+
    [Include code example or demo]
+
    ```
 
 2. **User Success Stories**
    ```
+
    🌟 Success Story: How [User/Team] Uses Task Tracker CLI
-   
+
    Learn how [user/team] improved their workflow:
    • Previous challenges
    • Implementation process
    • Results achieved
    • Key learnings
+
    ```
 
 3. **Technical Deep Dives**
    ```
+
    🔬 Under the Hood: Task Tracker CLI
-   
+
    Exploring how we implemented [feature]:
    • Design decisions
    • Technical challenges
    • Solution approach
    • Code examples
+
    ```
 
 ### Engagement Tracking

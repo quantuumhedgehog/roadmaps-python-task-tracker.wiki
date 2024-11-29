@@ -84,4 +84,10 @@ Task Tracker CLI works out of the box with default settings. However, you can cu
 ## Next Steps
 - Read the [User Guide](User-Guide) for detailed usage instructions
 - Check out the [Development Guide](Development-Guide) if you want to contribute
-- Visit our [Troubleshooting](Troubleshooting) page if you encounter any issues
+
+## Need Help?
+
+If you encounter any issues during installation or setup:
+- Double-check the installation steps above
+- Make sure you meet all prerequisites
+- Report installation issues on our GitHub repository

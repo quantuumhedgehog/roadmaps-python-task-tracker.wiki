@@ -124,9 +124,9 @@ If the data file becomes corrupted:
    - Archive old tasks
    - Keep the task list manageable
 
-## Getting Help
+## Need Help?
 
-- Use `task-cli` without any parameters to display help information
-- Use `task-cli <command>` for specific command help #TODO: Feature is not yet implemented
-- Visit our [Troubleshooting](Troubleshooting) page
-- Check our [FAQ](FAQ) for common questions
+If you encounter any issues:
+- Check the documentation above for correct usage
+- Report issues on our GitHub repository
+- Join our community discussions in [[Social Sharing]]

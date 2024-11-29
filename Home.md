@@ -41,17 +41,15 @@ task-cli add "Complete the project documentation"
 task-cli list
 ```
 
-## Need Help? 🤔
+## Support and Resources 📚
 
-- Check out our [[User Guide]] for detailed instructions
-- Visit our [[Troubleshooting]] page for common issues
-- Review our [[FAQ]] for quick answers
+- Check the [[User Guide]] for detailed usage instructions
+- Join our community discussions in [[Social Sharing]]
+- Report issues on our GitHub repository
 
 ## License and Credits 📜
 
-This project is licensed under the MIT License. See the [[License]] page for details.
-
-Special thanks to [Roadmap.sh](https://roadmap.sh/) for this learning project.
+This project is licensed under the MIT License. See the LICENSE file in the main repository for details.
 
 ## Features 🎉
 
@@ -212,10 +210,6 @@ Tasks are stored in a JSON file (`tasks.json` by default) with the following sch
     }
 ]
 ```
-
-## License 📜
-
-This project is licensed under the MIT License - see the [[License]] file for details.
 
 ## Acknowledgments 🙏
 

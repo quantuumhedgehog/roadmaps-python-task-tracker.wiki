@@ -22,8 +22,8 @@ task-cli list in-progress
 task-cli list done
 
 # List with filters
-task-cli list --priority high
-task-cli list --created-after 2024-01-01
+task-cli list --priority high #TODO: Feature is not yet implemented
+task-cli list --created-after 2024-01-01 #TODO: Feature is not yet implemented
 ```
 
 ### Task Updates
@@ -35,6 +35,11 @@ task-cli edit <task-id> "Updated description"
 task-cli mark-todo <task-id>
 task-cli mark-progress <task-id>
 task-cli mark-done <task-id>
+
+# Remove a task
+task-cli rm <task-id>
+# or
+task-cli remove <task-id>
 ```
 
 ## Advanced Usage
@@ -42,49 +47,45 @@ task-cli mark-done <task-id>
 ### Task Details
 ```shell
 # View detailed information about a task
-task-cli show <task-id>
+task-cli show <task-id> #TODO: Feature is not yet implemented
 
 # View task history
-task-cli history <task-id>
+task-cli history <task-id> #TODO: Feature is not yet implemented
 ```
 
 ### Batch Operations
 ```shell
 # Mark multiple tasks as done
-task-cli mark-done 1 2 3
+task-cli mark-done 1 2 3 #TODO: Feature is not yet implemented
 
 # Delete multiple tasks
-task-cli delete 1 2 3
+task-cli delete 1 2 3 #TODO: Feature is not yet implemented
 ```
 
 ### Data Management
 ```shell
 # Export tasks to JSON
-task-cli export tasks.json
+task-cli export tasks.json #TODO: Feature is not yet implemented
 
 # Import tasks from JSON
-task-cli import tasks.json
+task-cli import tasks.json #TODO: Feature is not yet implemented
 
 # Backup tasks
-task-cli backup
+task-cli backup #TODO: Feature is not yet implemented
 ```
 
 ## Tips and Tricks
 
-### Using Filters
+### Using Filters #TODO: Feature is not yet implemented
 - Filter by date range: `task-cli list --from 2024-01-01 --to 2024-01-31`
 - Filter by priority: `task-cli list --priority high`
 - Filter by keyword: `task-cli list --search "bug"`
 
-### Customizing Output
+### Customizing Output #TODO: Feature is not yet implemented
 - JSON format: `task-cli list --format json`
 - Table format: `task-cli list --format table`
-- Quiet mode: `task-cli list -q`
+- Ticket format: `task-cli list --format ticket`
 
-### Shortcuts
-- `task-cli l` instead of `task-cli list`
-- `task-cli a` instead of `task-cli add`
-- `task-cli e` instead of `task-cli edit`
 
 ## Common Issues
 
@@ -125,7 +126,7 @@ If the data file becomes corrupted:
 
 ## Getting Help
 
-- Use `task-cli --help` for command overview
-- Use `task-cli <command> --help` for specific command help
+- Use `task-cli` for command overview
+- Use `task-cli <command>` for specific command help
 - Visit our [Troubleshooting](Troubleshooting) page
 - Check our [FAQ](FAQ) for common questions
